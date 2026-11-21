@@ -1,28 +1,51 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ImageTools - Free Online Image & PDF Tools",
+  metadataBase: new URL("https://quickimagetools.vercel.app"),
+
+  title: "QuickImageTools - Free Online Image Tools",
+
   description:
-    "Compress JPG and PNG images, convert PNG to PDF, PDF to JPG and more. Free online image tools.",
+    "Free online image tools to compress, resize and convert JPG, PNG and WebP images. Fast, secure and easy to use.",
+
   keywords: [
-    "image compressor",
-    "jpg to png",
-    "png to pdf",
-    "pdf to png",
-    "image converter",
+    "free image compressor",
+    "image resizer",
+    "jpg to png converter",
+    "png to jpg converter",
+    "image to pdf",
+    "pdf to image",
     "online image tools",
+    "quick image tools",
   ],
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "QuickImageTools - Free Online Image Tools",
+    description:
+      "Compress, resize and convert images online for free.",
+    url: "https://quickimagetools.vercel.app",
+    siteName: "QuickImageTools",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+      </body>
     </html>
   );
 }
