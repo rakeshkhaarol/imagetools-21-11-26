@@ -26,6 +26,10 @@ export const metadata: Metadata = {
     follow: true,
   },
 
+  verification: {
+    google: "nv1LIj7VVToVKCb_ShBxMh0gGxOAkM779hJO3izcw_Q",
+  },
+
   openGraph: {
     title: "QuickImageTools - Free Online Image Tools",
     description:
@@ -43,9 +47,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
